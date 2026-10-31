@@ -37,7 +37,7 @@ public class Propellers : MonoBehaviour
 
     void Update()
     {
-        // Obracamy niezale¿nie ka¿de znalezione œmig³o kodem C#
+        
         foreach (Transform prop in propellers)
         {
             if (prop != null)

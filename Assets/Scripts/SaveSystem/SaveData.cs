@@ -36,5 +36,9 @@ public class SaveData
     //£adowarki
     public List<string> chargersNames = new List<string>();
     public List<int> chargersBattery = new List<int>();
+    //Misje
+    public string mission;
+    public float oxygenTimerUI;
+    public int cores;
 
 }

@@ -22,7 +22,7 @@ public class Screenshots : MonoBehaviour
     }
     public void TurnOffAllLights()
     {
-        // Znajduje wszystkie œwiat³a (aktywne i nieaktywne) w scenie
+        
         Light[] allLights = FindObjectsByType<Light>(FindObjectsInactive.Include, FindObjectsSortMode.None);
 
         foreach (Light l in allLights)

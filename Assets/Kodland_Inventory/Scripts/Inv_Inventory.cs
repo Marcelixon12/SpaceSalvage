@@ -76,10 +76,7 @@ public class Inv_Inventory : MonoBehaviour
         }
         
         inventoryItems.Add(itemName);
-        if (itemName == "GeneratorCore")
-        {
-            chara.cores += 1;
-        }
+        
 
         var buttonImage = buttons[inventoryItems.Count - 1].GetComponent<Image>();
         buttonImage.sprite = img;

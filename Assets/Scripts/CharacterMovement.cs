@@ -39,6 +39,7 @@ public class CharacterMovement : MonoBehaviour
     public string mission6 = "Find 5 generator cores and insert them: ";
     public string actualMission;
     public float oxygenTimerUI = 5f;
+    public GameObject HandLight;
 
 
 
@@ -54,6 +55,9 @@ public class CharacterMovement : MonoBehaviour
         flashl.GetComponent<Light>().enabled = true;
         cardLight.GetComponent<Light>().enabled = true;
         helmetLight.GetComponent<Light>().enabled = true;
+        HandLight.GetComponent<Light>().enabled = true;
+       
+
         oxygenUsage = 0.2f;
         oxygenTimerUI = 5f;
         actualMission = mission1 + Mathf.FloorToInt(oxygenTimerUI).ToString() + "s"; 
@@ -156,9 +160,9 @@ public class CharacterMovement : MonoBehaviour
 
         
     }
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
-        if (other.gameObject.CompareTag("Helmet") && !isPut)
+        if (other.gameObject.CompareTag("Helmet") && !isPut && Input.GetKeyDown(KeyCode.E))
         {
             isPut = true;
             oxygen = 100f;
@@ -168,12 +172,27 @@ public class CharacterMovement : MonoBehaviour
             
 
         }
-        if (other.gameObject.CompareTag("Bottle"))
+        if (other.gameObject.CompareTag("Bottle") && Input.GetKeyDown(KeyCode.E))
         {
             oxygen += 20f;
 
             other.gameObject.SetActive(false);
         }
+        
+        if(other.gameObject.CompareTag("Card") && Input.GetKeyDown(KeyCode.E))
+        {
+            Level = 1;
+            cardText2.SetActive(true);
+            actualMission = mission3;
+        }
+        if (other.gameObject.CompareTag("Flashlight") && Input.GetKeyDown(KeyCode.E))
+        {
+            actualMission = mission4;
+        }
+        
+    }
+    public void OnTriggerEnter(Collider other)
+    {
         if (other.gameObject.CompareTag("DroneLight") && inv.HasItem("GeneratorCore"))
         {
             inv.RemoveItem("GeneratorCore");
@@ -183,24 +202,15 @@ public class CharacterMovement : MonoBehaviour
         {
             oxygen -= 5;
         }
-        if(other.gameObject.CompareTag("Card"))
-        {
-            Level = 1;
-            cardText2.SetActive(true);
-            actualMission = mission3;
-        }
-        if (other.gameObject.CompareTag("Flashlight"))
-        {
-            actualMission = mission4;
-        }
         if (other.gameObject.CompareTag("Generator"))
         {
             actualMission = mission6;
         }
+
     }
     public void TurnOffAllLights()
     {
-        // Znajduje wszystkie œwiat³a (aktywne i nieaktywne) w scenie
+        
         Light[] allLights = FindObjectsByType<Light>(FindObjectsInactive.Include, FindObjectsSortMode.None);
 
         foreach (Light l in allLights)

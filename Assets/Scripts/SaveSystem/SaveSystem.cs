@@ -186,6 +186,9 @@ public class SaveSystem : MonoBehaviour
             data.oxygen = cmScript.oxygen;
             data.cardLevel = cmScript.Level;
             data.helmetPut = cmScript.isPut;
+            data.mission = cmScript.actualMission;
+            data.oxygenTimerUI = cmScript.oxygenTimerUI;
+            data.cores = cmScript.cores;
         }
 
         if (inventoryScript != null)
@@ -250,6 +253,9 @@ public class SaveSystem : MonoBehaviour
             cmScript.oxygen = data.oxygen;
             cmScript.Level = data.cardLevel;
             cmScript.isPut = data.helmetPut;
+            cmScript.actualMission = data.mission;
+            cmScript.oxygenTimerUI = data.oxygenTimerUI;
+            cmScript.cores = data.cores;
         }
 
 

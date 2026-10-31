@@ -13,9 +13,9 @@ public class Inv_Collected : MonoBehaviour
         inventory = FindObjectOfType<Inv_Inventory>();
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
-        if (other.gameObject.CompareTag("Player"))
+        if (other.gameObject.CompareTag("Player") && Input.GetKeyDown(KeyCode.E))
         {
             
             inventory.AddItem(image, itemName, gameObject);
