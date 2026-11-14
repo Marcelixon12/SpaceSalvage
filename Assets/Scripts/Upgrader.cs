@@ -18,7 +18,7 @@ public class Upgrader : MonoBehaviour
     }
     private void OnTriggerStay(Collider other)
     {
-        if (other.gameObject.CompareTag("Player") && Input.GetKeyDown(KeyCode.E))
+        if (other.gameObject.CompareTag("Player") && card.ePressed)
         {
             if(card.Level == 1)
             {

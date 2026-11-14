@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 
+
 public class UI : MonoBehaviour
 {
     public string code = "";
@@ -16,6 +17,7 @@ public class UI : MonoBehaviour
     public GameObject Note7;
     public GameObject Note8;
     public GameObject Note9;
+    public TMP_Text codeText;
     
 
     // Start is called before the first frame update
@@ -27,7 +29,7 @@ public class UI : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        TextUpdate();
     }
     public void Code1()
     {
@@ -115,5 +117,8 @@ public class UI : MonoBehaviour
     {
         Note9.SetActive(false);
     }
-    
+    public void TextUpdate()
+    {
+        codeText.text = code;
+    }
 }

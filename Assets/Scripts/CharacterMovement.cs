@@ -40,6 +40,7 @@ public class CharacterMovement : MonoBehaviour
     public string actualMission;
     public float oxygenTimerUI = 5f;
     public GameObject HandLight;
+    public bool ePressed;
 
 
 
@@ -67,6 +68,11 @@ public class CharacterMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            StopCoroutine("PressE");
+            StartCoroutine("PressE");
+        }
         float moveHorizontal = Input.GetAxis("Horizontal");
         float moveVertical = Input.GetAxis("Vertical");
         
@@ -146,13 +152,14 @@ public class CharacterMovement : MonoBehaviour
         {
             actualMission = mission6 + "(" + cores.ToString() + "/5)";
         }
+        
 
 
     }
     void FixedUpdate()
     {
         rb.MovePosition(transform.position + direction * currentSpeed * Time.fixedDeltaTime);
-
+        
     }
     void OnCollisionEnter(Collision collision)
     {
@@ -162,32 +169,36 @@ public class CharacterMovement : MonoBehaviour
     }
     private void OnTriggerStay(Collider other)
     {
-        if (other.gameObject.CompareTag("Helmet") && !isPut && Input.GetKeyDown(KeyCode.E))
+        if (other.gameObject.CompareTag("Helmet") && !isPut && ePressed)
         {
             isPut = true;
             oxygen = 100f;
             other.gameObject.SetActive(false);
             Mask.SetActive(true);
             actualMission = mission2;
-            
+            ePressed = false;
+
 
         }
-        if (other.gameObject.CompareTag("Bottle") && Input.GetKeyDown(KeyCode.E))
+        if (other.gameObject.CompareTag("Bottle") && ePressed)
         {
             oxygen += 20f;
 
             other.gameObject.SetActive(false);
+            ePressed = false;
         }
         
-        if(other.gameObject.CompareTag("Card") && Input.GetKeyDown(KeyCode.E))
+        if(other.gameObject.CompareTag("Card") && ePressed)
         {
             Level = 1;
             cardText2.SetActive(true);
             actualMission = mission3;
+            ePressed = false;
         }
-        if (other.gameObject.CompareTag("Flashlight") && Input.GetKeyDown(KeyCode.E))
+        if (other.gameObject.CompareTag("Flashlight") && ePressed)
         {
             actualMission = mission4;
+            ePressed = false;
         }
         
     }
@@ -232,5 +243,13 @@ public class CharacterMovement : MonoBehaviour
         cardText.text = "Card Level: " + Level.ToString();
         missionText.text = "Mission: " + actualMission;
     }
-    
+    IEnumerator PressE()
+    {
+        ePressed = true;
+        yield return new WaitForFixedUpdate();
+        yield return new WaitForFixedUpdate();
+        yield return new WaitForFixedUpdate(); 
+        ePressed = false;
+    }
+
 }
