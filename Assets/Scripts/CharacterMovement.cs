@@ -41,6 +41,7 @@ public class CharacterMovement : MonoBehaviour
     public float oxygenTimerUI = 5f;
     public GameObject HandLight;
     public bool ePressed;
+    public bool droneAttack = false;
 
 
 
@@ -200,24 +201,29 @@ public class CharacterMovement : MonoBehaviour
             actualMission = mission4;
             ePressed = false;
         }
+       
         
     }
     public void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("DroneLight") && inv.HasItem("GeneratorCore"))
-        {
-            inv.RemoveItem("GeneratorCore");
-            SpawnNewCore();
-        }
-        if (other.gameObject.CompareTag("Spider"))
-        {
-            oxygen -= 5;
-        }
+         
+       
+        
+        
+        
         if (other.gameObject.CompareTag("Generator"))
         {
             actualMission = mission6;
         }
 
+    }
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.gameObject.CompareTag("DroneLight"))
+        {
+            droneAttack = false;
+           
+        }
     }
     public void TurnOffAllLights()
     {
@@ -235,7 +241,7 @@ public class CharacterMovement : MonoBehaviour
     {
         int spawnPoint = Random.Range(0, coreSpawns.Length);
 
-        Instantiate(core, new Vector3(coreSpawns[spawnPoint].transform.position.x + Random.Range(-1, 1), coreSpawns[spawnPoint].transform.position.y, coreSpawns[spawnPoint].transform.position.z + Random.Range(-1, 1)), Quaternion.identity);
+        Instantiate(core, new Vector3(coreSpawns[spawnPoint].transform.position.x + Random.Range(-1, 1), coreSpawns[spawnPoint].transform.position.y, coreSpawns[spawnPoint].transform.position.z + Random.Range(-1, 1)), Quaternion.Euler(90f, 0f, 0f));
     }
     public void TextsUpdate()
     {

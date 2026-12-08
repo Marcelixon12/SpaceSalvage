@@ -1,0 +1,23 @@
+TESSARC — Modular Sci-Fi GUI Kit — Licence
+
+Copyright (c) 2026 the author of TESSARC — Modular Sci-Fi GUI Kit, as listed on its itch.io page ("the Author").
+
+This licence applies to everything in this download: SVG and PNG files, the manifest, the Godot files and the documentation ("the Assets"). The free sample is covered by the same licence.
+
+YOU MAY
+1. Use the Assets in any number of games, apps, prototypes and interactive projects, commercial or non-commercial, released on any platform.
+2. Modify the Assets: recolour, resize, crop, combine, or edit them in any way.
+3. Show the Assets in trailers, screenshots, store pages, devlogs and other promotion of your own project.
+4. Let your team members, contractors and publishers use the Assets while working on your project.
+
+YOU MAY NOT
+5. Sell, give away, share or sublicense the Assets, original or modified, as assets. This includes asset packs, UI kits, templates, sprite sheets, theme files or any product where the Assets can be used as assets by others.
+6. Put the Assets in a public repository or a download in a form that lets others take them for reuse. Shipping them inside your compiled or packaged game or app is fine. For open-source projects, keep the Assets out of the open licence and say that they are under this licence.
+7. Use the Assets, or anything derived from them, as a logo or trademark.
+8. Claim that you made the Assets.
+
+CREDIT
+Credit is appreciated but not required.
+
+NO WARRANTY
+The Assets are provided "as is", without warranty of any kind. The Author is not liable for any claim or damage arising from their use.

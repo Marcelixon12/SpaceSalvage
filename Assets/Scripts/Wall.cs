@@ -6,7 +6,7 @@ public class Wall : MonoBehaviour
 {
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Dron"))
+        if (other.gameObject.CompareTag("Dron") || other.gameObject.CompareTag("Spider"))
         {
             Rigidbody rb = other.GetComponent<Rigidbody>();
             Debug.Log("Dron colliduje ze œcian¹");

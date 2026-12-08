@@ -1535,7 +1535,7 @@ GameObject:
   - component: {fileID: 1890724857825914040}
   - component: {fileID: 5308880865603357788}
   m_Layer: 0
-  m_Name: little_spider
+  m_Name: little_spider 1
   m_TagString: Spider
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

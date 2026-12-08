@@ -7,11 +7,12 @@ public class Spider : MonoBehaviour
     Rigidbody rb;
     public float speed = 2f;
     public GameObject flash;
+     Animator anim;
 
     void Start()
     {
         rb = GetComponent<Rigidbody>();
-        
+        anim = GetComponent<Animator>();
     }
 
     void Update()
@@ -25,20 +26,10 @@ public class Spider : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Wall"))
-        {
-            
-            Debug.Log("Paj¹k colliduje ze œcian¹");
-            
-                rb.velocity = Vector3.zero;
-                rb.angularVelocity = Vector3.zero;
+        
+       
 
-                gameObject.transform.Rotate(0f, 180f, 0f);
-
-                rb.MovePosition(transform.position);
-                rb.MoveRotation(transform.rotation);
-           
-        }
 
     }
+    
 }

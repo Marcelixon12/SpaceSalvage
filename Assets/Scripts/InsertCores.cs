@@ -24,7 +24,7 @@ public class InsertCores : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            if (Input.GetKeyDown(KeyCode.E))
+            if (other.gameObject.GetComponent<CharacterMovement>().ePressed)
             {
                 if (inventory.HasItem(CoreID))
                 {

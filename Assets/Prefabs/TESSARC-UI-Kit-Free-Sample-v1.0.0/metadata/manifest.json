@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "themes": [
+    "tessarc-cyan"
+  ],
+  "sliceConvention": "left/top/right/bottom in output pixels, measured from outer edges. Unity Sprite.border order is (left, bottom, right, top). Godot StyleBoxTexture uses texture_margin_left/top/right/bottom.",
+  "assets": [
+    {
+      "id": "button-primary",
+      "theme": "tessarc-cyan",
+      "category": "buttons",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/buttons/button-primary-normal.svg",
+        "width": 160,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/buttons/button-primary-normal.png",
+          "width": 160,
+          "height": 48,
+          "slice": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          },
+          "contentInsets": {
+            "left": 20,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/buttons/button-primary-normal.png",
+          "width": 320,
+          "height": 96,
+          "slice": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          },
+          "contentInsets": {
+            "left": 40,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/buttons/button-primary-normal.png",
+          "width": 640,
+          "height": 192,
+          "slice": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          },
+          "contentInsets": {
+            "left": 80,
+            "top": 32,
+            "right": 64,
+            "bottom": 32
+          }
+        }
+      ],
+      "slice": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "contentInsets": {
+        "left": 20,
+        "top": 8,
+        "right": 16,
+        "bottom": 8
+      }
+    },
+    {
+      "id": "button-primary",
+      "theme": "tessarc-cyan",
+      "category": "buttons",
+      "stretch": "both",
+      "state": "hover",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/buttons/button-primary-hover.svg",
+        "width": 160,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/buttons/button-primary-hover.png",
+          "width": 160,
+          "height": 48,
+          "slice": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          },
+          "contentInsets": {
+            "left": 20,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/buttons/button-primary-hover.png",
+          "width": 320,
+          "height": 96,
+          "slice": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          },
+          "contentInsets": {
+            "left": 40,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/buttons/button-primary-hover.png",
+          "width": 640,
+          "height": 192,
+          "slice": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          },
+          "contentInsets": {
+            "left": 80,
+            "top": 32,
+            "right": 64,
+            "bottom": 32
+          }
+        }
+      ],
+      "slice": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "contentInsets": {
+        "left": 20,
+        "top": 8,
+        "right": 16,
+        "bottom": 8
+      }
+    },
+    {
+      "id": "button-primary",
+      "theme": "tessarc-cyan",
+      "category": "buttons",
+      "stretch": "both",
+      "state": "pressed",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/buttons/button-primary-pressed.svg",
+        "width": 160,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/buttons/button-primary-pressed.png",
+          "width": 160,
+          "height": 48,
+          "slice": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          },
+          "contentInsets": {
+            "left": 20,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/buttons/button-primary-pressed.png",
+          "width": 320,
+          "height": 96,
+          "slice": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          },
+          "contentInsets": {
+            "left": 40,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/buttons/button-primary-pressed.png",
+          "width": 640,
+          "height": 192,
+          "slice": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          },
+          "contentInsets": {
+            "left": 80,
+            "top": 32,
+            "right": 64,
+            "bottom": 32
+          }
+        }
+      ],
+      "slice": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "contentInsets": {
+        "left": 20,
+        "top": 8,
+        "right": 16,
+        "bottom": 8
+      }
+    },
+    {
+      "id": "button-primary",
+      "theme": "tessarc-cyan",
+      "category": "buttons",
+      "stretch": "both",
+      "state": "focus",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/buttons/button-primary-focus.svg",
+        "width": 160,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/buttons/button-primary-focus.png",
+          "width": 160,
+          "height": 48,
+          "slice": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          },
+          "contentInsets": {
+            "left": 20,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/buttons/button-primary-focus.png",
+          "width": 320,
+          "height": 96,
+          "slice": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          },
+          "contentInsets": {
+            "left": 40,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/buttons/button-primary-focus.png",
+          "width": 640,
+          "height": 192,
+          "slice": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          },
+          "contentInsets": {
+            "left": 80,
+            "top": 32,
+            "right": 64,
+            "bottom": 32
+          }
+        }
+      ],
+      "slice": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "contentInsets": {
+        "left": 20,
+        "top": 8,
+        "right": 16,
+        "bottom": 8
+      }
+    },
+    {
+      "id": "button-primary",
+      "theme": "tessarc-cyan",
+      "category": "buttons",
+      "stretch": "both",
+      "state": "disabled",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/buttons/button-primary-disabled.svg",
+        "width": 160,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/buttons/button-primary-disabled.png",
+          "width": 160,
+          "height": 48,
+          "slice": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          },
+          "contentInsets": {
+            "left": 20,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/buttons/button-primary-disabled.png",
+          "width": 320,
+          "height": 96,
+          "slice": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          },
+          "contentInsets": {
+            "left": 40,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/buttons/button-primary-disabled.png",
+          "width": 640,
+          "height": 192,
+          "slice": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          },
+          "contentInsets": {
+            "left": 80,
+            "top": 32,
+            "right": 64,
+            "bottom": 32
+          }
+        }
+      ],
+      "slice": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "contentInsets": {
+        "left": 20,
+        "top": 8,
+        "right": 16,
+        "bottom": 8
+      }
+    },
+    {
+      "id": "bar-fill",
+      "theme": "tessarc-cyan",
+      "category": "hud",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/hud/bar-fill-normal.svg",
+        "width": 240,
+        "height": 12
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/hud/bar-fill-normal.png",
+          "width": 240,
+          "height": 12,
+          "slice": {
+            "left": 8,
+            "top": 4,
+            "right": 8,
+            "bottom": 4
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/hud/bar-fill-normal.png",
+          "width": 480,
+          "height": 24,
+          "slice": {
+            "left": 16,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/hud/bar-fill-normal.png",
+          "width": 960,
+          "height": 48,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        }
+      ],
+      "slice": {
+        "left": 8,
+        "top": 4,
+        "right": 8,
+        "bottom": 4
+      }
+    },
+    {
+      "id": "bar-track",
+      "theme": "tessarc-cyan",
+      "category": "hud",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/hud/bar-track-normal.svg",
+        "width": 240,
+        "height": 12
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/hud/bar-track-normal.png",
+          "width": 240,
+          "height": 12,
+          "slice": {
+            "left": 8,
+            "top": 4,
+            "right": 8,
+            "bottom": 4
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/hud/bar-track-normal.png",
+          "width": 480,
+          "height": 24,
+          "slice": {
+            "left": 16,
+            "top": 8,
+            "right": 16,
+            "bottom": 8
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/hud/bar-track-normal.png",
+          "width": 960,
+          "height": 48,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 32,
+            "bottom": 16
+          }
+        }
+      ],
+      "slice": {
+        "left": 8,
+        "top": 4,
+        "right": 8,
+        "bottom": 4
+      }
+    },
+    {
+      "id": "icon-inventory",
+      "theme": "tessarc-cyan",
+      "category": "icons",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/icons/icon-inventory-normal.svg",
+        "width": 24,
+        "height": 24
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/icons/icon-inventory-normal.png",
+          "width": 24,
+          "height": 24
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/icons/icon-inventory-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/icons/icon-inventory-normal.png",
+          "width": 96,
+          "height": 96
+        }
+      ]
+    },
+    {
+      "id": "icon-settings",
+      "theme": "tessarc-cyan",
+      "category": "icons",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/icons/icon-settings-normal.svg",
+        "width": 24,
+        "height": 24
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/icons/icon-settings-normal.png",
+          "width": 24,
+          "height": 24
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/icons/icon-settings-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/icons/icon-settings-normal.png",
+          "width": 96,
+          "height": 96
+        }
+      ]
+    },
+    {
+      "id": "icon-shield",
+      "theme": "tessarc-cyan",
+      "category": "icons",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/icons/icon-shield-normal.svg",
+        "width": 24,
+        "height": 24
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/icons/icon-shield-normal.png",
+          "width": 24,
+          "height": 24
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/icons/icon-shield-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/icons/icon-shield-normal.png",
+          "width": 96,
+          "height": 96
+        }
+      ]
+    },
+    {
+      "id": "inventory-slot",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/inventory-slot-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/inventory-slot-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 16,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          },
+          "contentInsets": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/inventory-slot-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 32,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          },
+          "contentInsets": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/inventory-slot-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 64,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          },
+          "contentInsets": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          }
+        }
+      ],
+      "slice": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      },
+      "contentInsets": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      }
+    },
+    {
+      "id": "inventory-slot",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "hover",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/inventory-slot-hover.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/inventory-slot-hover.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 16,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          },
+          "contentInsets": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/inventory-slot-hover.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 32,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          },
+          "contentInsets": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/inventory-slot-hover.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 64,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          },
+          "contentInsets": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          }
+        }
+      ],
+      "slice": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      },
+      "contentInsets": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      }
+    },
+    {
+      "id": "inventory-slot",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "selected",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/inventory-slot-selected.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/inventory-slot-selected.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 16,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          },
+          "contentInsets": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/inventory-slot-selected.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 32,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          },
+          "contentInsets": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/inventory-slot-selected.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 64,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          },
+          "contentInsets": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          }
+        }
+      ],
+      "slice": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      },
+      "contentInsets": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      }
+    },
+    {
+      "id": "inventory-slot",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "disabled",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/inventory-slot-disabled.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/inventory-slot-disabled.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 16,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          },
+          "contentInsets": {
+            "left": 12,
+            "top": 12,
+            "right": 12,
+            "bottom": 12
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/inventory-slot-disabled.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 32,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          },
+          "contentInsets": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/inventory-slot-disabled.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 64,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          },
+          "contentInsets": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          }
+        }
+      ],
+      "slice": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      },
+      "contentInsets": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      }
+    },
+    {
+      "id": "rarity-common",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/rarity-common-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/rarity-common-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/rarity-common-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 64,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/rarity-common-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 128,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
+    {
+      "id": "rarity-epic",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/rarity-epic-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/rarity-epic-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/rarity-epic-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 64,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/rarity-epic-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 128,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
+    {
+      "id": "rarity-legendary",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/rarity-legendary-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/rarity-legendary-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/rarity-legendary-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 64,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/rarity-legendary-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 128,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
+    {
+      "id": "rarity-rare",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/rarity-rare-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/rarity-rare-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/rarity-rare-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 64,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/rarity-rare-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 128,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
+    {
+      "id": "rarity-uncommon",
+      "theme": "tessarc-cyan",
+      "category": "inventory",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/inventory/rarity-uncommon-normal.svg",
+        "width": 96,
+        "height": 96
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/inventory/rarity-uncommon-normal.png",
+          "width": 96,
+          "height": 96,
+          "slice": {
+            "left": 32,
+            "top": 16,
+            "right": 16,
+            "bottom": 16
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/inventory/rarity-uncommon-normal.png",
+          "width": 192,
+          "height": 192,
+          "slice": {
+            "left": 64,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/inventory/rarity-uncommon-normal.png",
+          "width": 384,
+          "height": 384,
+          "slice": {
+            "left": 128,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
+    {
+      "id": "item-crystal",
+      "theme": "tessarc-cyan",
+      "category": "items",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/items/item-crystal-normal.svg",
+        "width": 48,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/items/item-crystal-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/items/item-crystal-normal.png",
+          "width": 96,
+          "height": 96
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/items/item-crystal-normal.png",
+          "width": 192,
+          "height": 192
+        }
+      ]
+    },
+    {
+      "id": "item-keycard",
+      "theme": "tessarc-cyan",
+      "category": "items",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/items/item-keycard-normal.svg",
+        "width": 48,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/items/item-keycard-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/items/item-keycard-normal.png",
+          "width": 96,
+          "height": 96
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/items/item-keycard-normal.png",
+          "width": 192,
+          "height": 192
+        }
+      ]
+    },
+    {
+      "id": "item-medkit",
+      "theme": "tessarc-cyan",
+      "category": "items",
+      "stretch": "none",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/items/item-medkit-normal.svg",
+        "width": 48,
+        "height": 48
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/items/item-medkit-normal.png",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/items/item-medkit-normal.png",
+          "width": 96,
+          "height": 96
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/items/item-medkit-normal.png",
+          "width": 192,
+          "height": 192
+        }
+      ]
+    },
+    {
+      "id": "panel-standard",
+      "theme": "tessarc-cyan",
+      "category": "panels",
+      "stretch": "both",
+      "state": "normal",
+      "svg": {
+        "path": "assets/svg/tessarc-cyan/panels/panel-standard-normal.svg",
+        "width": 320,
+        "height": 200
+      },
+      "png": [
+        {
+          "scale": 1,
+          "path": "assets/png/1x/tessarc-cyan/panels/panel-standard-normal.png",
+          "width": 320,
+          "height": 200,
+          "slice": {
+            "left": 32,
+            "top": 32,
+            "right": 32,
+            "bottom": 32
+          },
+          "contentInsets": {
+            "left": 24,
+            "top": 24,
+            "right": 24,
+            "bottom": 24
+          }
+        },
+        {
+          "scale": 2,
+          "path": "assets/png/2x/tessarc-cyan/panels/panel-standard-normal.png",
+          "width": 640,
+          "height": 400,
+          "slice": {
+            "left": 64,
+            "top": 64,
+            "right": 64,
+            "bottom": 64
+          },
+          "contentInsets": {
+            "left": 48,
+            "top": 48,
+            "right": 48,
+            "bottom": 48
+          }
+        },
+        {
+          "scale": 4,
+          "path": "assets/png/4x/tessarc-cyan/panels/panel-standard-normal.png",
+          "width": 1280,
+          "height": 800,
+          "slice": {
+            "left": 128,
+            "top": 128,
+            "right": 128,
+            "bottom": 128
+          },
+          "contentInsets": {
+            "left": 96,
+            "top": 96,
+            "right": 96,
+            "bottom": 96
+          }
+        }
+      ],
+      "slice": {
+        "left": 32,
+        "top": 32,
+        "right": 32,
+        "bottom": 32
+      },
+      "contentInsets": {
+        "left": 24,
+        "top": 24,
+        "right": 24,
+        "bottom": 24
+      }
+    }
+  ]
+}

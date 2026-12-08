@@ -1,0 +1,94 @@
+{
+ "note": "9-slice margins of the pieces in this sample (full list in the full pack).",
+ "pieces": {
+  "btn_wide": {
+   "stretch": "horizontal only",
+   "margins_1x": [
+    68,
+    0,
+    68,
+    0
+   ],
+   "margins_2x": [
+    136,
+    0,
+    136,
+    0
+   ],
+   "min_size_2x": [
+    272,
+    0
+   ],
+   "order": "left, top, right, bottom (px of the exported file, padding included)"
+  },
+  "btn_round": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "toggle_off": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "toggle_on": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "checkbox_off": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "checkbox_on": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "slider_knob": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "slot": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "slider_track": {
+   "stretch": "horizontal only",
+   "margins_1x": [
+    23,
+    0,
+    23,
+    0
+   ],
+   "margins_2x": [
+    46,
+    0,
+    46,
+    0
+   ],
+   "min_size_2x": [
+    92,
+    0
+   ],
+   "order": "left, top, right, bottom (px of the exported file, padding included)"
+  },
+  "slot_common": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "slot_rare": {
+   "stretch": "fixed size (scale uniformly; do not 9-slice)"
+  },
+  "panel_steel": {
+   "stretch": "both directions",
+   "margins_1x": [
+    60,
+    50,
+    60,
+    50
+   ],
+   "margins_2x": [
+    120,
+    100,
+    120,
+    100
+   ],
+   "min_size_2x": [
+    240,
+    200
+   ],
+   "order": "left, top, right, bottom (px of the exported file, padding included)",
+   "max_clean_stretch": 1.5,
+   "note": "texture and rails smear beyond about 1.5x the art size (about 633x505 at 2x); use window_console for larger panels"
+  }
+ }
+}

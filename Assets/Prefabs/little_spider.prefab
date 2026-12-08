@@ -547,6 +547,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3555073748849888742}
   - component: {fileID: 8504128320023539640}
+  - component: {fileID: 3506129226046140806}
   m_Layer: 0
   m_Name: Trigger
   m_TagString: Spider
@@ -588,8 +589,21 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.2985879, z: 0.9192528}
-  m_Center: {x: 0, y: 0.19919252, z: 0.009756704}
+  m_Size: {x: 1, y: 0.47691807, z: 1.6028126}
+  m_Center: {x: -0, y: 0.110031776, z: -0.33202526}
+--- !u!114 &3506129226046140806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033530246096152582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 056bf4c8305691740a3ebe2f862c4da7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rb: {fileID: 0}
 --- !u!1 &2060621898536444609
 GameObject:
   m_ObjectHideFlags: 0

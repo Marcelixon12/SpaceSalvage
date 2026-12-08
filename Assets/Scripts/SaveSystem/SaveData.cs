@@ -31,6 +31,7 @@ public class SaveData
     //Rdzenie
     public List<string> activeCores = new List<string>();
     public List<string> collectedCoresOnGround = new List<string>();
+    public List<string> activeInserts = new List<string>();
     //Maska
     public bool helmetPut;
     //£adowarki

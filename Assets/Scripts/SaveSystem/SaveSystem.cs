@@ -16,6 +16,7 @@ public class SaveSystem : MonoBehaviour
     private List<GameObject> allStartingCoresOnGround = new List<GameObject>();
     public List<GameObject> allStartingItemsInWorld = new List<GameObject>();
     private List<GameObject> allStartingChargersInWorld = new List<GameObject>();
+    public List<GameObject> allStartingInserts = new List<GameObject>();
 
     void Awake()
     {
@@ -70,6 +71,13 @@ public class SaveSystem : MonoBehaviour
                     allStartingChargersInWorld.Add(toTrack);
             }
         }
+        InsertCores[] inserts = FindObjectsOfType<InsertCores>(true);
+        foreach (InsertCores insert in inserts)
+        {
+            allStartingInserts.Add(insert.gameObject);
+            Debug.LogError(insert != null ? insert.name : "NULL");
+        }
+        
     }
 
     void Update()
@@ -138,6 +146,19 @@ public class SaveSystem : MonoBehaviour
                 }
             }
         }
+        data.activeInserts.Clear();
+        foreach (GameObject insert in allStartingInserts)
+        {
+            if (insert != null)
+            {
+                if (insert.activeInHierarchy)
+                {
+                    data.activeInserts.Add(insert.name);
+                    
+                }
+            }
+        }
+        Debug.LogError("Lista: " + string.Join(", ", data.activeInserts));
         data.activeCores.Clear();
         GameObject[] slots = GameObject.FindGameObjectsWithTag("GeneratorSlot");
         foreach (GameObject slot in slots)
@@ -151,6 +172,7 @@ public class SaveSystem : MonoBehaviour
                 }
             }
         }
+        
         data.collectedCoresOnGround.Clear();
         foreach (GameObject core in allStartingCoresOnGround)
         {
@@ -364,6 +386,22 @@ public class SaveSystem : MonoBehaviour
         foreach (GameObject core in allStartingCoresOnGround)
         {
             if (core != null) core.SetActive(true);
+        }
+        foreach (GameObject insert in allStartingInserts)
+        {
+            if (insert != null)
+            {
+                if (data.activeInserts.Contains(insert.name))
+                {
+                    insert.SetActive(true);
+                    insert.GetComponent<BoxCollider>().enabled = false;
+                }
+                else
+                {
+                    insert.SetActive(false);
+                }
+            }
+
         }
         GameObject[] slots = GameObject.FindGameObjectsWithTag("GeneratorSlot");
         foreach (GameObject slot in slots)
